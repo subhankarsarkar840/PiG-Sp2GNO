@@ -1,0 +1,15 @@
+model:
+  modes1: 12
+  modes2: 12
+  width: 64
+  in_channels: 2
+  out_channels: 2
+  is_mesh: true
+  s1: 40
+  s2: 40
+
+train:
+  epochs: 200
+  batchsize: 16
+  base_lr: 0.0001
+  visual_freq: 20

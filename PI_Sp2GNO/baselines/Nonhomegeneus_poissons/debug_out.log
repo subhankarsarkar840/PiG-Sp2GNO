@@ -1,0 +1,9 @@
+--- Forward Pass ---
+Branch output: Mean=0.024750, Std=0.116837, Max=0.477501
+Enc (amax): Mean=0.168418, Std=0.098506, Max=0.477501
+Layer 1 act: Mean=0.022761, Std=0.479905
+Layer 1 * enc: Mean=0.001746, Std=0.103602
+Layer 2 act: Mean=0.004088, Std=0.092696
+Layer 2 * enc: Mean=0.000489, Std=0.016676
+Layer 3 linear: Mean=-0.006736, Std=0.078463
+Final output: Mean=-0.000229, Std=0.000042

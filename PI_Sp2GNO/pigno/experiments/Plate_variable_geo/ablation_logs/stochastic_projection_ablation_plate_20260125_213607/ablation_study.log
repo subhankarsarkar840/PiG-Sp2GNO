@@ -1,0 +1,68 @@
+2026-01-25 21:36:07,943 - INFO - ============================================================
+2026-01-25 21:36:07,943 - INFO - Starting Ablation Study: Stochastic Projection Hyperparameters for Plate Variable Geometry (Batched)
+2026-01-25 21:36:07,943 - INFO - ============================================================
+2026-01-25 21:36:07,943 - INFO - Neighbor values: [8, 12, 16, 20, 24, 28, 32]
+2026-01-25 21:36:07,943 - INFO - Device: cuda
+2026-01-25 21:36:07,943 - INFO - Batch size: 16
+2026-01-25 21:36:07,943 - INFO - Epochs per configuration: 800
+2026-01-25 21:36:13,084 - INFO - Total configurations to test: 7
+2026-01-25 21:36:13,084 - INFO - 
+============================================================
+2026-01-25 21:36:13,084 - INFO - Configuration 1/7
+2026-01-25 21:36:13,084 - INFO - ============================================================
+2026-01-25 21:36:13,084 - INFO - [Config 1] Training with N_b=8
+2026-01-25 21:36:16,146 - ERROR - [Config 1] Loss computation failed at epoch 0, batch 1: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 40.87 GiB already allocated; 20.53 GiB free; 58.08 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:16,178 - INFO - 
+============================================================
+2026-01-25 21:36:16,178 - INFO - Configuration 2/7
+2026-01-25 21:36:16,178 - INFO - ============================================================
+2026-01-25 21:36:16,179 - INFO - [Config 2] Training with N_b=12
+2026-01-25 21:36:16,576 - ERROR - [Config 2] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.42 GiB already allocated; 20.68 GiB free; 57.94 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:16,589 - INFO - 
+============================================================
+2026-01-25 21:36:16,589 - INFO - Configuration 3/7
+2026-01-25 21:36:16,589 - INFO - ============================================================
+2026-01-25 21:36:16,589 - INFO - [Config 3] Training with N_b=16
+2026-01-25 21:36:16,985 - ERROR - [Config 3] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.42 GiB already allocated; 20.83 GiB free; 57.78 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:16,998 - INFO - 
+============================================================
+2026-01-25 21:36:16,999 - INFO - Configuration 4/7
+2026-01-25 21:36:16,999 - INFO - ============================================================
+2026-01-25 21:36:16,999 - INFO - [Config 4] Training with N_b=20
+2026-01-25 21:36:17,395 - ERROR - [Config 4] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.42 GiB already allocated; 20.91 GiB free; 57.71 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:17,409 - INFO - 
+============================================================
+2026-01-25 21:36:17,409 - INFO - Configuration 5/7
+2026-01-25 21:36:17,409 - INFO - ============================================================
+2026-01-25 21:36:17,409 - INFO - [Config 5] Training with N_b=24
+2026-01-25 21:36:17,805 - ERROR - [Config 5] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.41 GiB already allocated; 20.97 GiB free; 57.65 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:17,819 - INFO - 
+============================================================
+2026-01-25 21:36:17,819 - INFO - Configuration 6/7
+2026-01-25 21:36:17,819 - INFO - ============================================================
+2026-01-25 21:36:17,819 - INFO - [Config 6] Training with N_b=28
+2026-01-25 21:36:18,214 - ERROR - [Config 6] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.41 GiB already allocated; 21.01 GiB free; 57.61 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:18,228 - INFO - 
+============================================================
+2026-01-25 21:36:18,228 - INFO - Configuration 7/7
+2026-01-25 21:36:18,228 - INFO - ============================================================
+2026-01-25 21:36:18,228 - INFO - [Config 7] Training with N_b=32
+2026-01-25 21:36:18,622 - ERROR - [Config 7] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 38.41 GiB already allocated; 21.04 GiB free; 57.57 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-25 21:36:18,637 - INFO - Results saved to: ablation_logs/stochastic_projection_ablation_plate_20260125_213607/ablation_results.csv
+2026-01-25 21:36:18,637 - INFO - 
+============================================================
+2026-01-25 21:36:18,637 - INFO - ABLATION STUDY RESULTS SUMMARY
+2026-01-25 21:36:18,637 - INFO - ============================================================
+2026-01-25 21:36:18,640 - INFO - 
+   config_id  neighbors_Nb  best_test_loss  best_epoch
+0          1             8             inf           0
+1          2            12             inf           0
+2          3            16             inf           0
+3          4            20             inf           0
+4          5            24             inf           0
+5          6            28             inf           0
+6          7            32             inf           0
+2026-01-25 21:36:18,658 - WARNING - No valid configurations found!
+2026-01-25 21:36:18,921 - INFO - Bar plot saved to: ablation_logs/stochastic_projection_ablation_plate_20260125_213607/ablation_barplot.pdf
+2026-01-25 21:36:18,921 - INFO - 
+Ablation study completed!

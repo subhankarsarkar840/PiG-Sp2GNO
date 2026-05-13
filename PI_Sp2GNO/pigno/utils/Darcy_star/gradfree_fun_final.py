@@ -1,0 +1,171 @@
+"""
+This code defines grident functions
+"""
+
+import torch
+from torch import Tensor                  # tensor node in the computation graph
+import torch.nn as nn                     # neural networks
+import torch.optim as optim               # optimizers e.g. gradient descent, ADAM, etc.
+
+#from scipy.stats import qmc
+import numpy as np
+import time
+#Set default dtype to float32
+torch.set_default_dtype(torch.float)
+torch.manual_seed(1234)
+np.random.seed(1234)
+
+device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+# device = torch.device('cpu')
+import matplotlib.pyplot as plt
+
+
+
+class gradientfree(nn.Module):
+    def __init__(self):
+        super(gradientfree, self).__init__() 
+        self.loss_function = nn.MSELoss(reduction ='mean') 
+        self.nr = 12
+        # self.radius =  0.0825   
+        self.radius =  0.0625
+    
+    def inverse_index(self, X_f_train,neighbor_indices):
+        x_ngr = X_f_train[neighbor_indices]  # Shape: [N, nr, 2]
+        dx = x_ngr - X_f_train.unsqueeze(1)  # Shape: [N, nr, 2]
+        md = torch.einsum('ijk,ijl->ikl', dx, dx)  # Shape: [N, nr, nr]
+        md_inv = torch.linalg.inv(md)
+        md_inv = md_inv.unsqueeze(1).repeat(1,self.nr,1,1)
+
+        return md_inv
+    
+
+    def neighbour_index(self, X_f_train):
+        # Calculate squared radius and distances
+        radius_squared = self.radius ** 2
+        dist_squared = torch.cdist(X_f_train, X_f_train, p=2).pow(2)
+        
+        # Mask to identify neighbors within the radius
+        neighbor_mask = dist_squared <= radius_squared
+        
+        # Replace distances of non-neighbors with a large value (infinity)
+        dist_squared[~neighbor_mask] = float('inf')
+        
+        # Sort distances and get sorted indices
+        sorted_distances, sorted_indices = dist_squared.sort(dim=1)
+        
+        # Mask invalid neighbors (those with `inf` distance) after sorting
+        valid_neighbor_mask = sorted_distances[:, :self.nr] < float('inf')
+        
+        # Prepare output tensor
+        num_rows = X_f_train.size(0)
+        neighbor_indices = torch.full((num_rows, self.nr), -1, dtype=torch.long, device=X_f_train.device)
+        
+        # Assign valid neighbors
+        neighbor_indices[valid_neighbor_mask] = sorted_indices[:, :self.nr][valid_neighbor_mask]
+        
+        # Fill remaining positions with row numbers
+        row_indices = torch.arange(num_rows, device=X_f_train.device).view(-1, 1)
+        neighbor_indices[neighbor_indices == -1] = row_indices.expand_as(neighbor_indices)[neighbor_indices == -1]
+
+        return neighbor_indices
+
+    
+    def calc_del_x_Sigma_inv(self, xx):
+
+        n_index = self.n_index
+        m = n_index.shape[1] 
+        x_ngr = xx[n_index.tolist(), :]
+
+        x_d = x_ngr - xx.unsqueeze(1).expand(-1, m, -1)
+        x_contracted = torch.einsum('ijp,ijpk->ijk', x_d, self.inv_mat)  # Change here: 'ijk' instead of 'ik'
+        return x_contracted
+
+    def loss_BC(self,up,usol):
+        loss_u = self.loss_function(up,usol)
+        return loss_u
+    
+    
+    def grad1(self,u_0):
+
+        n_index = self.n_index
+        m = n_index.shape[1]
+        u_ngr = u_0[n_index.tolist(),:]
+        u_d = u_ngr-u_0.unsqueeze(1).repeat(1,m,1)
+        grad = torch.einsum('ijp,ijk->ik', u_d, self.del_x_Sigma_inv)
+        return grad
+
+    
+    def grad2(self, u_x_t):
+        n_index = self.n_index
+        m = n_index.shape[1]
+        n = u_x_t.shape[0] # Get the batch size
+
+        u_ngr = u_x_t[n_index.tolist(), :]
+ 
+        u_d = u_ngr - u_x_t.unsqueeze(1).repeat(1, m, 1)
+        zdd = torch.einsum('ijp,ijk->ipk', u_d, self.del_x_Sigma_inv).reshape(n, 4)
+        
+        return zdd
+
+    def loss_PDE(self,x_to_train_f,u):
+
+        
+        nu = 0.01/np.pi
+                                
+        u_x_y = self.grad1(u)                                        
+        u_xx_yy = self.grad2(u_x_y)                                                                                                              
+        # u_x = u_x_y[:,[0]]
+        # u_y = u_x_y[:,[1]]
+      
+        # u_x = u_x_y[:,[0]]
+        # u_y = u_x_y[:,[1]]
+        #u_xx = u_xx_xy[:,[0]]
+        #u_yy = u_xy_yy[:,[1]]
+        #u_xx = u_xx_yy[:,[0]]
+        u_xx = u_xx_yy[:,[0]]
+        u_yy = u_xx_yy[:,[3]]
+        
+        f = u_xx + u_yy + 10
+        f_hat =  torch.zeros(x_to_train_f.shape[0],1).to(device)
+        loss_f = self.loss_function(f,f_hat)
+        return  loss_f     
+
+    def loss(self,up,usol,x_f_train, BC_flags):
+
+        x_f_train_int = x_f_train[np.where(BC_flags == 0)[0], :][:,:]
+
+        up_int = up[np.where(BC_flags == 0)[0], :][:,:]
+
+        up_bc = up[np.where(BC_flags == 1)[0], :]
+        usol_bc = usol[np.where(BC_flags == 1)[0], :]
+
+        self.n_index = self.neighbour_index(x_f_train_int)
+
+        self.inv_mat = self.inverse_index(x_f_train_int, self.n_index)
+
+        self.del_x_Sigma_inv = self.calc_del_x_Sigma_inv(x_f_train_int)
+
+        loss_u = self.loss_BC(up_bc,usol_bc)
+
+        loss_f = self.loss_PDE(x_f_train_int, up_int)
+
+        
+        loss_val = 300*loss_u + loss_f  # optimal value is arround 300
+        return loss_val
+ 
+
+
+
+
+def plot_neighbors(X_f_train, neighbor_indices, radius, num_neighbors_to_plot=12):
+    fig, ax = plt.subplots()
+    ax.scatter(X_f_train[:, 0], X_f_train[:, 1], label='Training points')
+    for i in range(num_neighbors_to_plot):
+        x = X_f_train[i]
+        neighbors = X_f_train[neighbor_indices[i]]
+        for neighbor in neighbors:
+            ax.plot([x[0], neighbor[0]], [x[1], neighbor[1]], color='gray', alpha=0.5)
+    ax.set_title(f'Neighbors with radius {radius}')
+    # plt.show()
+    plt.savefig('neighbors_new_algo_.png')
+    plt.close()

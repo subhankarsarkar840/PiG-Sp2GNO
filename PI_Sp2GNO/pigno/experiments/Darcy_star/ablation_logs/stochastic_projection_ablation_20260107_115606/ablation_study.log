@@ -1,0 +1,21 @@
+2026-01-07 11:56:06,529 - INFO - ============================================================
+2026-01-07 11:56:06,529 - INFO - Starting Ablation Study: Stochastic Projection Hyperparameters
+2026-01-07 11:56:06,529 - INFO - ============================================================
+2026-01-07 11:56:06,529 - INFO - Radius values: [0.04, 0.0625, 0.08, 0.1, 0.15, 0.2]
+2026-01-07 11:56:06,529 - INFO - Neighbor values: [8, 12, 16, 20, 25, 30]
+2026-01-07 11:56:06,529 - INFO - Device: cuda
+2026-01-07 11:56:06,529 - INFO - Epochs per configuration: 400
+2026-01-07 11:56:35,766 - INFO - [Config 1] Training with r=0.04, N_b=8
+2026-01-07 11:56:38,134 - ERROR - [Config 1] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:38,134 - INFO - [Config 2] Training with r=0.04, N_b=12
+2026-01-07 11:56:38,737 - ERROR - [Config 2] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:38,737 - INFO - [Config 3] Training with r=0.04, N_b=16
+2026-01-07 11:56:39,328 - ERROR - [Config 3] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:39,328 - INFO - [Config 4] Training with r=0.04, N_b=20
+2026-01-07 11:56:39,922 - ERROR - [Config 4] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:39,923 - INFO - [Config 5] Training with r=0.04, N_b=25
+2026-01-07 11:56:40,452 - ERROR - [Config 5] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:40,452 - INFO - [Config 6] Training with r=0.04, N_b=30
+2026-01-07 11:56:40,935 - ERROR - [Config 6] Failed to compute neighbor indices: linalg.inv: (Batch element 0): The diagonal element 1 is zero, the inversion could not be completed because the input matrix is singular.
+2026-01-07 11:56:40,935 - INFO - [Config 7] Training with r=0.0625, N_b=8
+2026-01-07 11:57:26,087 - INFO - [Config 7] Epoch 0: train_loss=274.364885, test_loss=0.905947

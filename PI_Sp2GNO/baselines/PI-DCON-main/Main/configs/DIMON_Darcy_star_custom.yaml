@@ -1,0 +1,12 @@
+model:
+  M_shape: 456                        # Max BC nodes (geometry-independent)
+  M_par: 456                          # Max BC nodes with 3D parameters
+  branch1_dim: [912, 128, 128, 128]   # Input: 2*M_shape (flattened BC coordinates)
+  branch2_dim: [1368, 128, 128, 128]  # Input: 3*M_par (flattened 3D parameters)
+  trunk_dim: [2, 128, 128, 128]       # Input: coordinates (x, y)
+
+train:
+  epochs: 1000
+  batchsize: 10
+  base_lr: 0.0001
+  visual_freq: 25

@@ -1,0 +1,21 @@
+model:
+  # Branch 1: for shape coordinates (input dim = 2 for x,y)
+  branch1_dim: [2, 128, 128, 128]
+  # Branch 2: for parameters (input dim = 4 for Plate: x,y,u,v)
+  branch2_dim: [4, 128, 128, 128]
+  # Trunk: for evaluation coordinates (input dim = 2 for x,y)
+  trunk_dim: [2, 128, 128, 128]
+  fc_dim: 128
+  N_layer: 3
+
+train:
+  epochs: 200
+  coor_sampling_size: 500
+  batchsize: 10
+  coor_sampling_freq: 3
+  base_lr: 0.0001
+  visual_freq: 2
+  weight_load: 10
+  weight_pde: 1
+  weight_fix: 10
+  weight_free: 1

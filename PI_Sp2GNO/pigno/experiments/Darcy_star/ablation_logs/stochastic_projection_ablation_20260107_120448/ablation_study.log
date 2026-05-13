@@ -1,0 +1,274 @@
+2026-01-07 12:04:48,903 - INFO - ============================================================
+2026-01-07 12:04:48,903 - INFO - Starting Ablation Study: Stochastic Projection Hyperparameters
+2026-01-07 12:04:48,903 - INFO - ============================================================
+2026-01-07 12:04:48,903 - INFO - Radius values: [0.0625, 0.08, 0.1, 0.15, 0.2, 0.3]
+2026-01-07 12:04:48,903 - INFO - Neighbor values: [12, 16, 20, 25, 30, 35]
+2026-01-07 12:04:48,904 - INFO - Device: cuda
+2026-01-07 12:04:48,904 - INFO - Batch size: 4
+2026-01-07 12:04:48,904 - INFO - Epochs per configuration: 400
+2026-01-07 12:04:49,137 - INFO - Total configurations to test: 36
+2026-01-07 12:04:49,137 - INFO - 
+============================================================
+2026-01-07 12:04:49,137 - INFO - Configuration 1/36
+2026-01-07 12:04:49,137 - INFO - ============================================================
+2026-01-07 12:04:49,137 - INFO - [Config 1] Training with r=0.0625, N_b=12
+2026-01-07 12:04:50,738 - ERROR - [Config 1] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,742 - INFO - 
+============================================================
+2026-01-07 12:04:50,742 - INFO - Configuration 2/36
+2026-01-07 12:04:50,742 - INFO - ============================================================
+2026-01-07 12:04:50,742 - INFO - [Config 2] Training with r=0.0625, N_b=16
+2026-01-07 12:04:50,790 - ERROR - [Config 2] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,792 - INFO - 
+============================================================
+2026-01-07 12:04:50,792 - INFO - Configuration 3/36
+2026-01-07 12:04:50,793 - INFO - ============================================================
+2026-01-07 12:04:50,793 - INFO - [Config 3] Training with r=0.0625, N_b=20
+2026-01-07 12:04:50,836 - ERROR - [Config 3] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,838 - INFO - 
+============================================================
+2026-01-07 12:04:50,838 - INFO - Configuration 4/36
+2026-01-07 12:04:50,838 - INFO - ============================================================
+2026-01-07 12:04:50,838 - INFO - [Config 4] Training with r=0.0625, N_b=25
+2026-01-07 12:04:50,880 - ERROR - [Config 4] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,882 - INFO - 
+============================================================
+2026-01-07 12:04:50,882 - INFO - Configuration 5/36
+2026-01-07 12:04:50,882 - INFO - ============================================================
+2026-01-07 12:04:50,882 - INFO - [Config 5] Training with r=0.0625, N_b=30
+2026-01-07 12:04:50,925 - ERROR - [Config 5] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,927 - INFO - 
+============================================================
+2026-01-07 12:04:50,927 - INFO - Configuration 6/36
+2026-01-07 12:04:50,927 - INFO - ============================================================
+2026-01-07 12:04:50,927 - INFO - [Config 6] Training with r=0.0625, N_b=35
+2026-01-07 12:04:50,969 - ERROR - [Config 6] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:50,971 - INFO - 
+============================================================
+2026-01-07 12:04:50,971 - INFO - Configuration 7/36
+2026-01-07 12:04:50,971 - INFO - ============================================================
+2026-01-07 12:04:50,971 - INFO - [Config 7] Training with r=0.08, N_b=12
+2026-01-07 12:04:51,013 - ERROR - [Config 7] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,015 - INFO - 
+============================================================
+2026-01-07 12:04:51,015 - INFO - Configuration 8/36
+2026-01-07 12:04:51,015 - INFO - ============================================================
+2026-01-07 12:04:51,015 - INFO - [Config 8] Training with r=0.08, N_b=16
+2026-01-07 12:04:51,057 - ERROR - [Config 8] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,059 - INFO - 
+============================================================
+2026-01-07 12:04:51,059 - INFO - Configuration 9/36
+2026-01-07 12:04:51,060 - INFO - ============================================================
+2026-01-07 12:04:51,060 - INFO - [Config 9] Training with r=0.08, N_b=20
+2026-01-07 12:04:51,102 - ERROR - [Config 9] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,104 - INFO - 
+============================================================
+2026-01-07 12:04:51,104 - INFO - Configuration 10/36
+2026-01-07 12:04:51,104 - INFO - ============================================================
+2026-01-07 12:04:51,104 - INFO - [Config 10] Training with r=0.08, N_b=25
+2026-01-07 12:04:51,146 - ERROR - [Config 10] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,148 - INFO - 
+============================================================
+2026-01-07 12:04:51,148 - INFO - Configuration 11/36
+2026-01-07 12:04:51,148 - INFO - ============================================================
+2026-01-07 12:04:51,148 - INFO - [Config 11] Training with r=0.08, N_b=30
+2026-01-07 12:04:51,189 - ERROR - [Config 11] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,191 - INFO - 
+============================================================
+2026-01-07 12:04:51,191 - INFO - Configuration 12/36
+2026-01-07 12:04:51,191 - INFO - ============================================================
+2026-01-07 12:04:51,191 - INFO - [Config 12] Training with r=0.08, N_b=35
+2026-01-07 12:04:51,234 - ERROR - [Config 12] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,236 - INFO - 
+============================================================
+2026-01-07 12:04:51,236 - INFO - Configuration 13/36
+2026-01-07 12:04:51,236 - INFO - ============================================================
+2026-01-07 12:04:51,236 - INFO - [Config 13] Training with r=0.1, N_b=12
+2026-01-07 12:04:51,278 - ERROR - [Config 13] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,280 - INFO - 
+============================================================
+2026-01-07 12:04:51,280 - INFO - Configuration 14/36
+2026-01-07 12:04:51,280 - INFO - ============================================================
+2026-01-07 12:04:51,280 - INFO - [Config 14] Training with r=0.1, N_b=16
+2026-01-07 12:04:51,322 - ERROR - [Config 14] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,324 - INFO - 
+============================================================
+2026-01-07 12:04:51,324 - INFO - Configuration 15/36
+2026-01-07 12:04:51,324 - INFO - ============================================================
+2026-01-07 12:04:51,324 - INFO - [Config 15] Training with r=0.1, N_b=20
+2026-01-07 12:04:51,366 - ERROR - [Config 15] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,368 - INFO - 
+============================================================
+2026-01-07 12:04:51,368 - INFO - Configuration 16/36
+2026-01-07 12:04:51,368 - INFO - ============================================================
+2026-01-07 12:04:51,368 - INFO - [Config 16] Training with r=0.1, N_b=25
+2026-01-07 12:04:51,410 - ERROR - [Config 16] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,412 - INFO - 
+============================================================
+2026-01-07 12:04:51,412 - INFO - Configuration 17/36
+2026-01-07 12:04:51,412 - INFO - ============================================================
+2026-01-07 12:04:51,412 - INFO - [Config 17] Training with r=0.1, N_b=30
+2026-01-07 12:04:51,455 - ERROR - [Config 17] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,457 - INFO - 
+============================================================
+2026-01-07 12:04:51,457 - INFO - Configuration 18/36
+2026-01-07 12:04:51,457 - INFO - ============================================================
+2026-01-07 12:04:51,457 - INFO - [Config 18] Training with r=0.1, N_b=35
+2026-01-07 12:04:51,499 - ERROR - [Config 18] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,501 - INFO - 
+============================================================
+2026-01-07 12:04:51,501 - INFO - Configuration 19/36
+2026-01-07 12:04:51,501 - INFO - ============================================================
+2026-01-07 12:04:51,501 - INFO - [Config 19] Training with r=0.15, N_b=12
+2026-01-07 12:04:51,544 - ERROR - [Config 19] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,546 - INFO - 
+============================================================
+2026-01-07 12:04:51,546 - INFO - Configuration 20/36
+2026-01-07 12:04:51,546 - INFO - ============================================================
+2026-01-07 12:04:51,546 - INFO - [Config 20] Training with r=0.15, N_b=16
+2026-01-07 12:04:51,589 - ERROR - [Config 20] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,591 - INFO - 
+============================================================
+2026-01-07 12:04:51,591 - INFO - Configuration 21/36
+2026-01-07 12:04:51,591 - INFO - ============================================================
+2026-01-07 12:04:51,591 - INFO - [Config 21] Training with r=0.15, N_b=20
+2026-01-07 12:04:51,634 - ERROR - [Config 21] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,636 - INFO - 
+============================================================
+2026-01-07 12:04:51,636 - INFO - Configuration 22/36
+2026-01-07 12:04:51,636 - INFO - ============================================================
+2026-01-07 12:04:51,636 - INFO - [Config 22] Training with r=0.15, N_b=25
+2026-01-07 12:04:51,682 - ERROR - [Config 22] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,684 - INFO - 
+============================================================
+2026-01-07 12:04:51,684 - INFO - Configuration 23/36
+2026-01-07 12:04:51,684 - INFO - ============================================================
+2026-01-07 12:04:51,684 - INFO - [Config 23] Training with r=0.15, N_b=30
+2026-01-07 12:04:51,727 - ERROR - [Config 23] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,729 - INFO - 
+============================================================
+2026-01-07 12:04:51,729 - INFO - Configuration 24/36
+2026-01-07 12:04:51,729 - INFO - ============================================================
+2026-01-07 12:04:51,730 - INFO - [Config 24] Training with r=0.15, N_b=35
+2026-01-07 12:04:51,774 - ERROR - [Config 24] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,776 - INFO - 
+============================================================
+2026-01-07 12:04:51,776 - INFO - Configuration 25/36
+2026-01-07 12:04:51,776 - INFO - ============================================================
+2026-01-07 12:04:51,776 - INFO - [Config 25] Training with r=0.2, N_b=12
+2026-01-07 12:04:51,819 - ERROR - [Config 25] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,821 - INFO - 
+============================================================
+2026-01-07 12:04:51,821 - INFO - Configuration 26/36
+2026-01-07 12:04:51,822 - INFO - ============================================================
+2026-01-07 12:04:51,822 - INFO - [Config 26] Training with r=0.2, N_b=16
+2026-01-07 12:04:51,865 - ERROR - [Config 26] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,867 - INFO - 
+============================================================
+2026-01-07 12:04:51,867 - INFO - Configuration 27/36
+2026-01-07 12:04:51,867 - INFO - ============================================================
+2026-01-07 12:04:51,867 - INFO - [Config 27] Training with r=0.2, N_b=20
+2026-01-07 12:04:51,911 - ERROR - [Config 27] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,913 - INFO - 
+============================================================
+2026-01-07 12:04:51,913 - INFO - Configuration 28/36
+2026-01-07 12:04:51,913 - INFO - ============================================================
+2026-01-07 12:04:51,913 - INFO - [Config 28] Training with r=0.2, N_b=25
+2026-01-07 12:04:51,955 - ERROR - [Config 28] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:51,957 - INFO - 
+============================================================
+2026-01-07 12:04:51,957 - INFO - Configuration 29/36
+2026-01-07 12:04:51,957 - INFO - ============================================================
+2026-01-07 12:04:51,957 - INFO - [Config 29] Training with r=0.2, N_b=30
+2026-01-07 12:04:52,000 - ERROR - [Config 29] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,002 - INFO - 
+============================================================
+2026-01-07 12:04:52,002 - INFO - Configuration 30/36
+2026-01-07 12:04:52,002 - INFO - ============================================================
+2026-01-07 12:04:52,002 - INFO - [Config 30] Training with r=0.2, N_b=35
+2026-01-07 12:04:52,044 - ERROR - [Config 30] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,046 - INFO - 
+============================================================
+2026-01-07 12:04:52,046 - INFO - Configuration 31/36
+2026-01-07 12:04:52,046 - INFO - ============================================================
+2026-01-07 12:04:52,046 - INFO - [Config 31] Training with r=0.3, N_b=12
+2026-01-07 12:04:52,088 - ERROR - [Config 31] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,090 - INFO - 
+============================================================
+2026-01-07 12:04:52,090 - INFO - Configuration 32/36
+2026-01-07 12:04:52,090 - INFO - ============================================================
+2026-01-07 12:04:52,090 - INFO - [Config 32] Training with r=0.3, N_b=16
+2026-01-07 12:04:52,134 - ERROR - [Config 32] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,136 - INFO - 
+============================================================
+2026-01-07 12:04:52,136 - INFO - Configuration 33/36
+2026-01-07 12:04:52,136 - INFO - ============================================================
+2026-01-07 12:04:52,136 - INFO - [Config 33] Training with r=0.3, N_b=20
+2026-01-07 12:04:52,178 - ERROR - [Config 33] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,180 - INFO - 
+============================================================
+2026-01-07 12:04:52,180 - INFO - Configuration 34/36
+2026-01-07 12:04:52,180 - INFO - ============================================================
+2026-01-07 12:04:52,181 - INFO - [Config 34] Training with r=0.3, N_b=25
+2026-01-07 12:04:52,223 - ERROR - [Config 34] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,225 - INFO - 
+============================================================
+2026-01-07 12:04:52,225 - INFO - Configuration 35/36
+2026-01-07 12:04:52,225 - INFO - ============================================================
+2026-01-07 12:04:52,225 - INFO - [Config 35] Training with r=0.3, N_b=30
+2026-01-07 12:04:52,267 - ERROR - [Config 35] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,269 - INFO - 
+============================================================
+2026-01-07 12:04:52,269 - INFO - Configuration 36/36
+2026-01-07 12:04:52,270 - INFO - ============================================================
+2026-01-07 12:04:52,270 - INFO - [Config 36] Training with r=0.3, N_b=35
+2026-01-07 12:04:52,311 - ERROR - [Config 36] Failed: Sizes of tensors must match except in dimension 2. Expected size 1 but got size 4 for tensor number 1 in the list.
+2026-01-07 12:04:52,314 - INFO - Results saved to: ablation_logs/stochastic_projection_ablation_20260107_120448/ablation_results.csv
+2026-01-07 12:04:52,345 - INFO - Pivot table saved to: ablation_logs/stochastic_projection_ablation_20260107_120448/ablation_results_pivot.csv
+2026-01-07 12:04:52,346 - INFO - 
+============================================================
+2026-01-07 12:04:52,346 - INFO - ABLATION STUDY RESULTS SUMMARY
+2026-01-07 12:04:52,346 - INFO - ============================================================
+2026-01-07 12:04:52,349 - INFO - 
+    config_id  radius_r  neighbors_Nb  best_test_loss  best_epoch
+0           1    0.0625            12             inf          -1
+1           2    0.0625            16             inf          -1
+2           3    0.0625            20             inf          -1
+3           4    0.0625            25             inf          -1
+4           5    0.0625            30             inf          -1
+5           6    0.0625            35             inf          -1
+6           7    0.0800            12             inf          -1
+7           8    0.0800            16             inf          -1
+8           9    0.0800            20             inf          -1
+9          10    0.0800            25             inf          -1
+10         11    0.0800            30             inf          -1
+11         12    0.0800            35             inf          -1
+12         13    0.1000            12             inf          -1
+13         14    0.1000            16             inf          -1
+14         15    0.1000            20             inf          -1
+15         16    0.1000            25             inf          -1
+16         17    0.1000            30             inf          -1
+17         18    0.1000            35             inf          -1
+18         19    0.1500            12             inf          -1
+19         20    0.1500            16             inf          -1
+20         21    0.1500            20             inf          -1
+21         22    0.1500            25             inf          -1
+22         23    0.1500            30             inf          -1
+23         24    0.1500            35             inf          -1
+24         25    0.2000            12             inf          -1
+25         26    0.2000            16             inf          -1
+26         27    0.2000            20             inf          -1
+27         28    0.2000            25             inf          -1
+28         29    0.2000            30             inf          -1
+29         30    0.2000            35             inf          -1
+30         31    0.3000            12             inf          -1
+31         32    0.3000            16             inf          -1
+32         33    0.3000            20             inf          -1
+33         34    0.3000            25             inf          -1
+34         35    0.3000            30             inf          -1
+35         36    0.3000            35             inf          -1
+2026-01-07 12:04:52,349 - WARNING - No valid configurations found!
+2026-01-07 12:04:53,733 - INFO - Heatmap saved to: ablation_logs/stochastic_projection_ablation_20260107_120448/ablation_heatmap.pdf
+2026-01-07 12:04:55,267 - INFO - Heatmap PNG saved to: ablation_logs/stochastic_projection_ablation_20260107_120448/ablation_heatmap.png
+2026-01-07 12:04:55,267 - INFO - 
+Ablation study completed!

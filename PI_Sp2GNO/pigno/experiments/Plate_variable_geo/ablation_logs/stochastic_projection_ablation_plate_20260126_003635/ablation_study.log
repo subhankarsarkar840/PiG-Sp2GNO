@@ -1,0 +1,165 @@
+2026-01-26 00:36:35,800 - INFO - ============================================================
+2026-01-26 00:36:35,800 - INFO - Starting Ablation Study: Stochastic Projection Hyperparameters for Plate Variable Geometry (Interpolate Batched)
+2026-01-26 00:36:35,800 - INFO - ============================================================
+2026-01-26 00:36:35,800 - INFO - Using: GraphFNOInterpolateBatched model with PlateGANODatasetInterpolateBatched
+2026-01-26 00:36:35,800 - INFO - k (graph KNN): 20 (fixed)
+2026-01-26 00:36:35,800 - INFO - Neighbor values (N_b): [8, 12, 16, 20, 24]
+2026-01-26 00:36:35,800 - INFO - Radius values (r): [0.5, 0.75, 1.0, 1.5]
+2026-01-26 00:36:35,800 - INFO - Device: cuda
+2026-01-26 00:36:35,800 - INFO - Batch size: 16
+2026-01-26 00:36:35,800 - INFO - Epochs per configuration: 800
+2026-01-26 00:36:35,800 - INFO - Total configurations to test: 20
+2026-01-26 00:36:35,800 - INFO - 
+############################################################
+2026-01-26 00:36:35,800 - INFO - Loading interpolate batched dataset with k=20
+2026-01-26 00:36:35,801 - INFO - ############################################################
+2026-01-26 00:36:40,692 - INFO - 
+============================================================
+2026-01-26 00:36:40,692 - INFO - Configuration 1/20: N_b=8, r=0.5
+2026-01-26 00:36:40,692 - INFO - ============================================================
+2026-01-26 00:36:40,692 - INFO - [Config 1] Training with N_b=8, r=0.5
+2026-01-26 00:36:42,630 - ERROR - [Config 1] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 39.77 GiB already allocated; 20.82 GiB free; 57.81 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:42,833 - INFO - 
+============================================================
+2026-01-26 00:36:42,833 - INFO - Configuration 2/20: N_b=8, r=0.75
+2026-01-26 00:36:42,833 - INFO - ============================================================
+2026-01-26 00:36:42,833 - INFO - [Config 2] Training with N_b=8, r=0.75
+2026-01-26 00:36:43,626 - ERROR - [Config 2] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:43,783 - INFO - 
+============================================================
+2026-01-26 00:36:43,783 - INFO - Configuration 3/20: N_b=8, r=1.0
+2026-01-26 00:36:43,783 - INFO - ============================================================
+2026-01-26 00:36:43,783 - INFO - [Config 3] Training with N_b=8, r=1.0
+2026-01-26 00:36:43,925 - ERROR - [Config 3] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:44,101 - INFO - 
+============================================================
+2026-01-26 00:36:44,101 - INFO - Configuration 4/20: N_b=8, r=1.5
+2026-01-26 00:36:44,101 - INFO - ============================================================
+2026-01-26 00:36:44,101 - INFO - [Config 4] Training with N_b=8, r=1.5
+2026-01-26 00:36:44,240 - ERROR - [Config 4] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:44,417 - INFO - 
+============================================================
+2026-01-26 00:36:44,417 - INFO - Configuration 5/20: N_b=12, r=0.5
+2026-01-26 00:36:44,417 - INFO - ============================================================
+2026-01-26 00:36:44,417 - INFO - [Config 5] Training with N_b=12, r=0.5
+2026-01-26 00:36:44,562 - ERROR - [Config 5] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:44,738 - INFO - 
+============================================================
+2026-01-26 00:36:44,738 - INFO - Configuration 6/20: N_b=12, r=0.75
+2026-01-26 00:36:44,738 - INFO - ============================================================
+2026-01-26 00:36:44,738 - INFO - [Config 6] Training with N_b=12, r=0.75
+2026-01-26 00:36:44,877 - ERROR - [Config 6] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:45,053 - INFO - 
+============================================================
+2026-01-26 00:36:45,054 - INFO - Configuration 7/20: N_b=12, r=1.0
+2026-01-26 00:36:45,054 - INFO - ============================================================
+2026-01-26 00:36:45,054 - INFO - [Config 7] Training with N_b=12, r=1.0
+2026-01-26 00:36:45,192 - ERROR - [Config 7] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:45,369 - INFO - 
+============================================================
+2026-01-26 00:36:45,369 - INFO - Configuration 8/20: N_b=12, r=1.5
+2026-01-26 00:36:45,369 - INFO - ============================================================
+2026-01-26 00:36:45,369 - INFO - [Config 8] Training with N_b=12, r=1.5
+2026-01-26 00:36:45,512 - ERROR - [Config 8] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:45,689 - INFO - 
+============================================================
+2026-01-26 00:36:45,689 - INFO - Configuration 9/20: N_b=16, r=0.5
+2026-01-26 00:36:45,689 - INFO - ============================================================
+2026-01-26 00:36:45,689 - INFO - [Config 9] Training with N_b=16, r=0.5
+2026-01-26 00:36:45,827 - ERROR - [Config 9] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:46,003 - INFO - 
+============================================================
+2026-01-26 00:36:46,004 - INFO - Configuration 10/20: N_b=16, r=0.75
+2026-01-26 00:36:46,004 - INFO - ============================================================
+2026-01-26 00:36:46,004 - INFO - [Config 10] Training with N_b=16, r=0.75
+2026-01-26 00:36:46,143 - ERROR - [Config 10] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:46,319 - INFO - 
+============================================================
+2026-01-26 00:36:46,319 - INFO - Configuration 11/20: N_b=16, r=1.0
+2026-01-26 00:36:46,319 - INFO - ============================================================
+2026-01-26 00:36:46,319 - INFO - [Config 11] Training with N_b=16, r=1.0
+2026-01-26 00:36:46,468 - ERROR - [Config 11] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:46,642 - INFO - 
+============================================================
+2026-01-26 00:36:46,642 - INFO - Configuration 12/20: N_b=16, r=1.5
+2026-01-26 00:36:46,642 - INFO - ============================================================
+2026-01-26 00:36:46,643 - INFO - [Config 12] Training with N_b=16, r=1.5
+2026-01-26 00:36:46,780 - ERROR - [Config 12] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:46,957 - INFO - 
+============================================================
+2026-01-26 00:36:46,957 - INFO - Configuration 13/20: N_b=20, r=0.5
+2026-01-26 00:36:46,957 - INFO - ============================================================
+2026-01-26 00:36:46,957 - INFO - [Config 13] Training with N_b=20, r=0.5
+2026-01-26 00:36:47,096 - ERROR - [Config 13] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:47,272 - INFO - 
+============================================================
+2026-01-26 00:36:47,272 - INFO - Configuration 14/20: N_b=20, r=0.75
+2026-01-26 00:36:47,272 - INFO - ============================================================
+2026-01-26 00:36:47,273 - INFO - [Config 14] Training with N_b=20, r=0.75
+2026-01-26 00:36:47,419 - ERROR - [Config 14] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:47,594 - INFO - 
+============================================================
+2026-01-26 00:36:47,594 - INFO - Configuration 15/20: N_b=20, r=1.0
+2026-01-26 00:36:47,595 - INFO - ============================================================
+2026-01-26 00:36:47,595 - INFO - [Config 15] Training with N_b=20, r=1.0
+2026-01-26 00:36:47,739 - ERROR - [Config 15] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:47,915 - INFO - 
+============================================================
+2026-01-26 00:36:47,915 - INFO - Configuration 16/20: N_b=20, r=1.5
+2026-01-26 00:36:47,916 - INFO - ============================================================
+2026-01-26 00:36:47,916 - INFO - [Config 16] Training with N_b=20, r=1.5
+2026-01-26 00:36:48,060 - ERROR - [Config 16] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:48,237 - INFO - 
+============================================================
+2026-01-26 00:36:48,237 - INFO - Configuration 17/20: N_b=24, r=0.5
+2026-01-26 00:36:48,237 - INFO - ============================================================
+2026-01-26 00:36:48,237 - INFO - [Config 17] Training with N_b=24, r=0.5
+2026-01-26 00:36:48,376 - ERROR - [Config 17] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:48,552 - INFO - 
+============================================================
+2026-01-26 00:36:48,552 - INFO - Configuration 18/20: N_b=24, r=0.75
+2026-01-26 00:36:48,552 - INFO - ============================================================
+2026-01-26 00:36:48,552 - INFO - [Config 18] Training with N_b=24, r=0.75
+2026-01-26 00:36:48,685 - ERROR - [Config 18] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:48,862 - INFO - 
+============================================================
+2026-01-26 00:36:48,862 - INFO - Configuration 19/20: N_b=24, r=1.0
+2026-01-26 00:36:48,862 - INFO - ============================================================
+2026-01-26 00:36:48,862 - INFO - [Config 19] Training with N_b=24, r=1.0
+2026-01-26 00:36:48,995 - ERROR - [Config 19] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:49,172 - INFO - 
+============================================================
+2026-01-26 00:36:49,172 - INFO - Configuration 20/20: N_b=24, r=1.5
+2026-01-26 00:36:49,172 - INFO - ============================================================
+2026-01-26 00:36:49,172 - INFO - [Config 20] Training with N_b=24, r=1.5
+2026-01-26 00:36:49,305 - ERROR - [Config 20] Loss computation failed at epoch 0, batch 0: CUDA out of memory. Tried to allocate 23.08 GiB (GPU 0; 79.14 GiB total capacity; 34.01 GiB already allocated; 21.11 GiB free; 57.51 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+2026-01-26 00:36:49,634 - INFO - Results saved to: ablation_logs/stochastic_projection_ablation_plate_20260126_003635/ablation_results.csv
+2026-01-26 00:36:49,634 - INFO - 
+============================================================
+2026-01-26 00:36:49,634 - INFO - ABLATION STUDY RESULTS SUMMARY
+2026-01-26 00:36:49,634 - INFO - ============================================================
+2026-01-26 00:36:49,637 - INFO - 
+    config_id  neighbors_Nb  radius_r  best_test_loss  best_epoch
+0           1             8      0.50             inf           0
+1           2             8      0.75             inf           0
+2           3             8      1.00             inf           0
+3           4             8      1.50             inf           0
+4           5            12      0.50             inf           0
+5           6            12      0.75             inf           0
+6           7            12      1.00             inf           0
+7           8            12      1.50             inf           0
+8           9            16      0.50             inf           0
+9          10            16      0.75             inf           0
+10         11            16      1.00             inf           0
+11         12            16      1.50             inf           0
+12         13            20      0.50             inf           0
+13         14            20      0.75             inf           0
+14         15            20      1.00             inf           0
+15         16            20      1.50             inf           0
+16         17            24      0.50             inf           0
+17         18            24      0.75             inf           0
+18         19            24      1.00             inf           0
+19         20            24      1.50             inf           0
+2026-01-26 00:36:49,638 - WARNING - No valid configurations found!
+2026-01-26 00:36:49,638 - INFO - 
+Ablation study completed!

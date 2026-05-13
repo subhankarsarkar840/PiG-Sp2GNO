@@ -1,0 +1,42 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pt
+*.npz
+*.mat
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Cursor / VSCode project data
+.cursor/
+
+# Large raw datasets (kept locally, not in GitHub)
+raw_data/
+
+# Processed / generated data
+PI_Sp2GNO/pigno/processed_data/
+
+# Training logs, images, and checkpoints
+PI_Sp2GNO/pigno/experiments/**/logs/
+logs/
+
+# Baseline experiment outputs
+PI_Sp2GNO/baselines/PI-DCON-main/res/
+PI_Sp2GNO/baselines/PI-GANO-main/res/
+
+# FV-PIFNO-Data
+FV-PIFNO-Data/data/
+
+# AI agent configuration files (project-specific)
+AGENTS.md
+GEMINI.md
+CLAUDE.md

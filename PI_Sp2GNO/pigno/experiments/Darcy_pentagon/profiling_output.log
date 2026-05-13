@@ -1,0 +1,133 @@
+================training started ===================
+dataset_name : Darcy Pentagon PROFILING EIGEN
+number of GraphFourier Layer 4
+batch_size: 2
+Epoch 0: Precomp=12.50ms, OnTheFly=3493.17ms, EigenPercent=99.6%
+0 time: 2.30s train_mse: 321.222504 test_mse: 0.989080
+/home/subhankar/softwares/miniconda3/envs/BGCN_torch/lib/python3.11/site-packages/matplotlib/tri/_tritools.py:105: RuntimeWarning: invalid value encountered in sqrt
+  4.0*np.sqrt(prod[~bool_flat]))
+1 time: 0.32s train_mse: 307.314163 test_mse: 1.004365
+2 time: 0.32s train_mse: 290.806042 test_mse: 0.887890
+3 time: 0.32s train_mse: 298.327289 test_mse: 1.079962
+4 time: 0.33s train_mse: 278.129300 test_mse: 1.075224
+5 time: 0.31s train_mse: 271.592175 test_mse: 0.836206
+6 time: 0.30s train_mse: 259.238852 test_mse: 0.908165
+7 time: 0.33s train_mse: 245.913486 test_mse: 0.981599
+8 time: 0.30s train_mse: 254.596213 test_mse: 0.952777
+9 time: 0.32s train_mse: 239.226718 test_mse: 0.818589
+10 time: 0.30s train_mse: 232.782596 test_mse: 0.926462
+11 time: 0.32s train_mse: 240.339120 test_mse: 1.053098
+12 time: 0.29s train_mse: 213.218402 test_mse: 1.008407
+13 time: 0.33s train_mse: 217.458957 test_mse: 0.794598
+14 time: 0.31s train_mse: 230.361685 test_mse: 1.044261
+15 time: 0.33s train_mse: 229.685886 test_mse: 0.862293
+16 time: 0.31s train_mse: 218.496130 test_mse: 0.819789
+17 time: 0.31s train_mse: 221.330432 test_mse: 0.991095
+18 time: 0.32s train_mse: 195.887543 test_mse: 0.961384
+19 time: 0.34s train_mse: 199.395023 test_mse: 0.822507
+Epoch 20: Precomp=15.85ms, OnTheFly=3430.75ms, EigenPercent=99.6%
+20 time: 0.29s train_mse: 184.781454 test_mse: 0.822545
+21 time: 0.28s train_mse: 204.688007 test_mse: 1.054054
+22 time: 0.32s train_mse: 189.105304 test_mse: 0.866509
+23 time: 0.31s train_mse: 181.929559 test_mse: 0.762546
+24 time: 0.33s train_mse: 176.450690 test_mse: 0.790568
+processed_data_dir /home/subhankar/PI-Sp2GNO_review_1_changing/PI_Sp2GNO/pigno/processed_data
+Data files already exist. Skipping data generation.
+
+================================================================================
+EPOCH 0 - EIGENVALUE DECOMPOSITION PROFILING RESULTS
+================================================================================
+
+--- Per-batch Average Timing (over 5 test batches) ---
+  With PRECOMPUTED eigenvectors:  12.50 ms
+  With ON-THE-FLY eigenvectors:   3493.17 ms
+  Slowdown factor:                279.51x
+
+--- Eigenvalue Decomposition Breakdown (ON-THE-FLY) ---
+  Total eigen computation time:   3480.59 ms
+    - Laplacian construction:     2.38 ms
+    - LOBPCG eigen decomposition: 1732.25 ms
+  GNN forward pass time:          11.59 ms
+
+--- CRITICAL METRIC ---
+  Eigen decomposition percentage: 99.6% of total forward pass
+================================================================================
+
+Test loss improved from inf to 0.989080. Saving model...
+Test loss did not improve (lowest: 0.989080). Model not saved.
+Test loss improved from 0.989080 to 0.887890. Saving model...
+Test loss did not improve (lowest: 0.887890). Model not saved.
+Test loss did not improve (lowest: 0.887890). Model not saved.
+Test loss improved from 0.887890 to 0.836206. Saving model...
+Test loss did not improve (lowest: 0.836206). Model not saved.
+Test loss did not improve (lowest: 0.836206). Model not saved.
+Test loss did not improve (lowest: 0.836206). Model not saved.
+Test loss improved from 0.836206 to 0.818589. Saving model...
+Test loss did not improve (lowest: 0.818589). Model not saved.
+Test loss did not improve (lowest: 0.818589). Model not saved.
+Test loss did not improve (lowest: 0.818589). Model not saved.
+Test loss improved from 0.818589 to 0.794598. Saving model...
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+
+================================================================================
+EPOCH 20 - EIGENVALUE DECOMPOSITION PROFILING RESULTS
+================================================================================
+
+--- Per-batch Average Timing (over 5 test batches) ---
+  With PRECOMPUTED eigenvectors:  15.85 ms
+  With ON-THE-FLY eigenvectors:   3430.75 ms
+  Slowdown factor:                216.45x
+
+--- Eigenvalue Decomposition Breakdown (ON-THE-FLY) ---
+  Total eigen computation time:   3418.99 ms
+    - Laplacian construction:     2.15 ms
+    - LOBPCG eigen decomposition: 1703.07 ms
+  GNN forward pass time:          10.84 ms
+
+--- CRITICAL METRIC ---
+  Eigen decomposition percentage: 99.6% of total forward pass
+================================================================================
+
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss did not improve (lowest: 0.794598). Model not saved.
+Test loss improved from 0.794598 to 0.762546. Saving model...
+Test loss did not improve (lowest: 0.762546). Model not saved.
+
+================================================================================
+FINAL EIGENVALUE DECOMPOSITION PROFILING SUMMARY
+================================================================================
+
+--- Final Statistics (over 5 test batches, batch_size=2) ---
+  Average forward pass with PRECOMPUTED eigenvectors: 13.41 ± 4.52 ms
+  Average forward pass with ON-THE-FLY eigenvectors:  1924.06 ± 198.81 ms
+  Slowdown factor: 143.45x
+
+--- Eigenvalue Decomposition Breakdown (per sample in batch) ---
+  Laplacian construction:     2.08 ± 0.35 ms
+  LOBPCG eigen decomposition: 950.66 ± 243.19 ms
+  Total eigen per batch:      1909.91 ± 199.94 ms
+  GNN forward pass:           12.17 ± 1.15 ms
+
+--- CRITICAL DEPLOYMENT METRICS ---
+  Eigenvalue decomposition: 99.3% of total forward pass
+  GNN computation:          0.6% of total forward pass
+  Overhead ratio:           143.45x slower than precomputed
+
+--- Implications for Real-World Deployment ---
+  WARNING: Eigenvalue decomposition dominates (99.3%) - consider:
+    1. Chebyshev polynomial approximation (avoids explicit decomposition)
+    2. Pre-trained eigenvector estimation networks
+    3. Caching for similar geometries
+    4. GPU-accelerated eigensolvers (cuSOLVER)
+================================================================================
+
+Profiling log saved to: logs/training_logs_2026-01-26_23-55-12/profiling_log.txt
+Profiling summary CSV saved to: logs/training_logs_2026-01-26_23-55-12/predictions/profiling_summary.csv
+Detailed profiling CSV saved to: logs/training_logs_2026-01-26_23-55-12/predictions/profiling_detailed.csv
+Per-sample profiling CSV saved to: logs/training_logs_2026-01-26_23-55-12/predictions/profiling_per_sample.csv

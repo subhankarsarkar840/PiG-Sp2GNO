@@ -1,0 +1,21 @@
+2026-01-26 00:37:05,638 - INFO - ============================================================
+2026-01-26 00:37:05,638 - INFO - Starting Ablation Study: Stochastic Projection Hyperparameters for Plate Variable Geometry (Interpolate Batched)
+2026-01-26 00:37:05,638 - INFO - ============================================================
+2026-01-26 00:37:05,638 - INFO - Using: GraphFNOInterpolateBatched model with PlateGANODatasetInterpolateBatched
+2026-01-26 00:37:05,638 - INFO - k (graph KNN): 20 (fixed)
+2026-01-26 00:37:05,639 - INFO - Neighbor values (N_b): [8, 12, 16, 20, 24]
+2026-01-26 00:37:05,639 - INFO - Radius values (r): [0.5, 0.75, 1.0, 1.5]
+2026-01-26 00:37:05,639 - INFO - Device: cuda
+2026-01-26 00:37:05,639 - INFO - Batch size: 12
+2026-01-26 00:37:05,639 - INFO - Epochs per configuration: 800
+2026-01-26 00:37:05,639 - INFO - Total configurations to test: 20
+2026-01-26 00:37:05,639 - INFO - 
+############################################################
+2026-01-26 00:37:05,639 - INFO - Loading interpolate batched dataset with k=20
+2026-01-26 00:37:05,639 - INFO - ############################################################
+2026-01-26 00:37:10,503 - INFO - 
+============================================================
+2026-01-26 00:37:10,503 - INFO - Configuration 1/20: N_b=8, r=0.5
+2026-01-26 00:37:10,503 - INFO - ============================================================
+2026-01-26 00:37:10,503 - INFO - [Config 1] Training with N_b=8, r=0.5
+2026-01-26 00:37:36,204 - INFO - [Config 1] Epoch 0: time=24.17s, train_loss=40.263644, test_loss=0.743256

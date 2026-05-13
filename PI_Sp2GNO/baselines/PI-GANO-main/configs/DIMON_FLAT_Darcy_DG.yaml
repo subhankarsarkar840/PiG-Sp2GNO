@@ -1,0 +1,24 @@
+model:
+  # FLAT DIMON for Darcy: Uses flattened inputs without masking/pooling
+  # Branch 2 takes only u values (omitting x,y coordinates from par)
+  M_shape: 224                        # Max shape/boundary nodes (from Darcy_DG data: 448/2)
+  M_par: 224                          # Max parameter nodes - only u values
+  # Branch 1: for flattened shape coordinates (input dim = 2*M_shape = 448)
+  branch1_dim: [448, 128, 128, 128]
+  # Branch 2: for flattened parameter values (input dim = M_par = 224, only u values)
+  branch2_dim: [224, 128, 128, 128]
+  # Trunk: for evaluation coordinates (input dim = 2 for x,y)
+  trunk_dim: [2, 128, 128, 128]
+  fc_dim: 128
+  N_layer: 3
+
+train:
+  epochs: 200
+  coor_sampling_size: 500
+  batchsize: 200
+  coor_sampling_freq: 3
+  base_lr: 0.0001
+  visual_freq: 20
+  weight_bc: 1000
+  weight_pde: 1
+

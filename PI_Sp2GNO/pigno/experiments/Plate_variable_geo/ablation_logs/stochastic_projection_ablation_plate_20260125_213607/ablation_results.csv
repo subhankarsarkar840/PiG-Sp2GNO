@@ -1,0 +1,8 @@
+config_id,neighbors_Nb,best_test_loss,best_epoch
+1,8,inf,0
+2,12,inf,0
+3,16,inf,0
+4,20,inf,0
+5,24,inf,0
+6,28,inf,0
+7,32,inf,0

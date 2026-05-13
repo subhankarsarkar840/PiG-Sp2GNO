@@ -1,0 +1,12 @@
+model:
+  M_shape: 162                        # Max BC/load nodes (geometry-independent)
+  M_par: 162                          # Max BC/load nodes with 4D parameters
+  branch1_dim: [324, 128, 128, 128]   # Input: 2*M_shape (flattened BC coordinates)
+  branch2_dim: [162, 128, 128, 128]   # Input: 4*M_par (flattened 4D parameters)
+  trunk_dim: [2, 128, 128, 128]       # Input: coordinates (x, y)
+
+train:
+  epochs: 500
+  batchsize: 16
+  base_lr: 0.0001
+  visual_freq: 20

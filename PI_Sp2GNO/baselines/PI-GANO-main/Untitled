@@ -1,0 +1,1 @@
+python PINO_plate_training.py --model DIMON --data plate_stress_DG

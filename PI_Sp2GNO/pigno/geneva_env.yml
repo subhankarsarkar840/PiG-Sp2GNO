@@ -1,0 +1,11 @@
+name: fenics_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.6.5
+  - cudatoolkit=10.0
+  - torchvision=0.3.0
+  - pytorch=1.1.0
+  - fenics=2019.1.0
+prefix: /home/subhankar/softwares/miniconda3/envs/fenics_env

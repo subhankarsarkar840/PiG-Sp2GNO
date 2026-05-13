@@ -1,0 +1,19 @@
+model:
+  modes1: 12
+  modes2: 12
+  width: 64
+  in_channels: 1  # u - boundary values filled, interior zeros
+  out_channels: 1  # u
+  is_mesh: true
+  s1: 40
+  s2: 40
+
+train:
+  epochs: 1000
+  coor_sampling_size: 500
+  batchsize: 20
+  coor_sampling_freq: 3
+  base_lr: 0.0001
+  visual_freq: 20
+  weight_bc: 100
+  weight_pde: 1

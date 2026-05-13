@@ -1,0 +1,17 @@
+model:
+  M_bc: 456                           # Number of boundary condition points
+  fc_dim: 128                         # Hidden layer dimension
+  N_layer: 3                          # Number of layers in each network
+  branch1_dim: [912, 128, 128, 128]   # Input: 2*M_bc (flattened BC coordinates)
+  branch2_dim: [456, 128, 128, 128]   # Input: M_bc (boundary values only)
+  trunk_dim: [2, 128, 128, 128]       # Input: coordinates (x, y)
+
+train:
+  epochs: 200
+  coor_sampling_size: 500
+  batchsize: 20
+  coor_sampling_freq: 3
+  base_lr: 0.0001
+  bc_weight: 300
+  visual_freq: 25
+
